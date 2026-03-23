@@ -93,7 +93,7 @@ Lancement et vérification
 
 3. Ouvrir dans le navigateur :
    - API racine : http://localhost:3000/ (retourne un petit JSON de bienvenue)
-   - Documentation Swagger : http://localhost:3000/api-docs
+   - Documentation Swagger : http://localhost:5001/api-docs
 
 Endpoints (liste et exemples)
 ----------------------------
