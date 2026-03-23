@@ -48,7 +48,7 @@ Installation rapide (local, VS Code)
    npm run dev
 
 5. Ouvrir Swagger UI pour explorer l’API :
-   http://localhost:3000/api-docs
+   http://localhost:5001/api-docs
 
 Structure du projet
 -------------------
@@ -92,7 +92,7 @@ Lancement et vérification
    Serveur démarré sur : http://localhost:5001
 
 3. Ouvrir dans le navigateur :
-   - API racine : http://localhost:3000/ (retourne un petit JSON de bienvenue)
+   - API racine : http://localhost:5001/ (retourne un petit JSON de bienvenue)
    - Documentation Swagger : http://localhost:5001/api-docs
 
 Endpoints (liste et exemples)
@@ -103,15 +103,7 @@ Base : http://localhost:5001/api/articles
 - URL : POST /api/articles
 - Body (JSON) requis : titre, contenu, auteur
 - Exemple payload :
-{
-  "titre": "Mon premier article",
-  "contenu": "Contenu de démonstration.",
-  "auteur": "AMBA SYLVAIN",
-  "date": "2026-01-27",
-  "categorie": "Tech",
-  "tags": "nodejs,api"
-}
-- Réponse attendue : 201 Created + { message, id }
+
 
 2) Lister les articles (GET)
 - URL : GET /api/articles
@@ -142,19 +134,19 @@ Exemples de tests (curl)
 curl -X POST http://localhost:3000/api/articles -H "Content-Type: application/json" -d '{"titre":"Test","contenu":"abc","auteur":"AMBA"}'
 
 - Liste :
-curl http://localhost:3000/api/articles
+curl http://localhost:5001/api/articles
 
 - Recherche :
-curl "http://localhost:3000/api/articles/search?query=Test"
+curl "http://localhost:5001/api/articles/search?query=Test"
 
 - Get par id :
-curl http://localhost:3000/api/articles/1
+curl http://localhost:5001/api/articles/1
 
 - Update :
-curl -X PUT http://localhost:3000/api/articles/1 -H "Content-Type: application/json" -d '{"titre":"Modifié"}'
+curl -X PUT http://localhost:5001/api/articles/1 -H "Content-Type: application/json" -d '{"titre":"Modifié"}'
 
 - Delete :
-curl -X DELETE http://localhost:3000/api/articles/1
+curl -X DELETE http://localhost:5001/api/articles/1
 
 Swagger / Documentation interactive
 ----------------------------------
